@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Resume | Aaron D (1BO24CS001)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Aaron <span>D</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <button type="button" class="btn-icon" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="theme-icon">&#9790;</span> <span class="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container document-wrapper">
+    <!-- Document Header -->
+    <section class="doc-header card reveal">
+      <div>
+        <h1>Aaron D</h1>
+        <p class="doc-subtitle">B.E. Computer Science &amp; Engineering &bull; 5th Semester (CSE-A) &bull; USN: 1BO24CS001</p>
+        <p class="doc-meta">
+          Brindavan College of Engineering, Yelahanka, Bengaluru &ndash; 560063 &bull;
+          <a href="mailto:aaron.d.cse@brindavancollege.edu.in">aaron.d.cse@brindavancollege.edu.in</a> &bull;
+          +91 98450 12345
+        </p>
+      </div>
+      <div class="doc-actions no-print">
+        <button type="button" class="btn btn-ghost copy-email" data-email="aaron.d.cse@brindavancollege.edu.in">
+          Copy Email
+        </button>
+        <button type="button" class="btn btn-primary" id="printBtn">
+          Print / Save as PDF
+        </button>
+      </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section class="card section-card reveal">
+      <h2>Career Objective</h2>
+      <p>
+        To secure a challenging internship or entry-level Software Engineering role where I can
+        apply my strong foundation in Computer Science, full-stack web development, and database
+        systems to build reliable, user-centric software while continuously growing my technical expertise.
+      </p>
+    </section>
+
+    <!-- Education -->
+    <section class="card section-card reveal">
+      <h2>Education</h2>
+      <div class="timeline">
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <h3>B.E. in Computer Science &amp; Engineering</h3>
+            <span class="tag">2024 &ndash; Present (5th Sem)</span>
+          </div>
+          <p class="muted">
+            Brindavan College of Engineering, Dwarakanagar, Bagalur Main Road, Yelahanka, Bengaluru &ndash; 560063
+            (Affiliated to Visvesvaraya Technological University, Belagavi)
+          </p>
+          <p><strong>USN:</strong> 1BO24CS001 &bull; <strong>CGPA:</strong> 8.75 / 10.0</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <h3>Pre-University Course (PUC &ndash; PCMC)</h3>
+            <span class="tag">2022 &ndash; 2024</span>
+          </div>
+          <p class="muted">Department of Pre-University Education, Karnataka &bull; Bengaluru</p>
+          <p><strong>Percentage:</strong> 91.5%</p>
+        </div>
+
+        <div class="timeline-item">
+          <div class="timeline-top">
+            <h3>Secondary School Leaving Certificate (SSLC)</h3>
+            <span class="tag">2022</span>
+          </div>
+          <p class="muted">Karnataka Secondary Education Examination Board (KSEEB) &bull; Bengaluru</p>
+          <p><strong>Percentage:</strong> 93.2%</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technical Skills -->
+    <section class="card section-card reveal">
+      <div class="section-top-row">
+        <h2>Technical Skills</h2>
+        <div class="filter-group no-print" role="group" aria-label="Filter skills">
+          <button type="button" class="filter-btn active" data-filter="all">All</button>
+          <button type="button" class="filter-btn" data-filter="lang">Languages</button>
+          <button type="button" class="filter-btn" data-filter="web">Web</button>
+          <button type="button" class="filter-btn" data-filter="tools">DB &amp; Tools</button>
+        </div>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-item" data-category="web">
+          <div class="skill-label"><span>HTML5 &amp; CSS3</span><span>92%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="92"></div></div>
+        </div>
+        <div class="skill-item" data-category="web">
+          <div class="skill-label"><span>JavaScript &amp; jQuery</span><span>85%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="85"></div></div>
+        </div>
+        <div class="skill-item" data-category="lang">
+          <div class="skill-label"><span>C &amp; C++</span><span>84%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="84"></div></div>
+        </div>
+        <div class="skill-item" data-category="lang">
+          <div class="skill-label"><span>Java &amp; Python</span><span>82%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="82"></div></div>
+        </div>
+        <div class="skill-item" data-category="tools">
+          <div class="skill-label"><span>MySQL &amp; DBMS</span><span>80%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="80"></div></div>
+        </div>
+        <div class="skill-item" data-category="tools">
+          <div class="skill-label"><span>Git, GitHub &amp; Linux</span><span>78%</span></div>
+          <div class="skill-bar"><div class="skill-fill" data-level="78"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="card section-card reveal">
+      <h2>Academic Projects</h2>
+      <div class="project-list">
+        <article class="project-item">
+          <div class="timeline-top">
+            <h3>Campus Event &amp; Club Registration Portal</h3>
+            <span class="tag">HTML5, CSS3, jQuery, PHP, MySQL</span>
+          </div>
+          <p>
+            Built a responsive web portal allowing students to browse technical fests, register
+            for workshops with client-side validation, and generate confirmation receipts stored in MySQL.
+          </p>
+        </article>
+
+        <article class="project-item">
+          <div class="timeline-top">
+            <h3>Smart Library Book Tracker</h3>
+            <span class="tag">Java, JDBC, MySQL</span>
+          </div>
+          <p>
+            Developed a desktop library management utility supporting ISBN search, issue/return
+            tracking, overdue fine calculation, and automated low-stock alerts for department books.
+          </p>
+        </article>
+
+        <article class="project-item">
+          <div class="timeline-top">
+            <h3>Interactive Algorithm Visualizer</h3>
+            <span class="tag">JavaScript, HTML5 Canvas, CSS</span>
+          </div>
+          <p>
+            Created a browser-based tool that animates Sorting (Quick, Merge, Bubble) and Graph
+            Traversal (BFS, DFS) algorithms step-by-step with adjustable speed controls.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements -->
+    <section class="card section-card reveal">
+      <h2>Certifications &amp; Achievements</h2>
+      <ul class="clean-list">
+        <li><strong>Responsive Web Design</strong> &ndash; freeCodeCamp Certification (2025).</li>
+        <li><strong>Programming in Java</strong> &ndash; NPTEL Elite Certificate (2025).</li>
+        <li><strong>SQL &amp; Relational Databases 101</strong> &ndash; IBM Cognitive Class (2025).</li>
+        <li>Secured <strong>2nd Place</strong> in Inter-Collegiate Web Design Hackathon at BrCE Bengaluru (2025).</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aaron D (1BO24CS001) &bull; Brindavan College of Engineering, Bengaluru</p>
+      <p class="muted"><a href="biodata.html">Switch to Bio-data &rarr;</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>

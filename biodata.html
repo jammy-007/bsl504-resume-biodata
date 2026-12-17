@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio-data | Aaron D (1BO24CS001)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="navbar no-print">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">Aaron <span>D</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">&#9776;</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+        <button type="button" class="btn-icon" id="themeToggle" aria-label="Toggle dark mode">
+          <span class="theme-icon">&#9790;</span> <span class="theme-label">Dark</span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container document-wrapper">
+    <!-- Bio-data Header -->
+    <section class="doc-header card reveal">
+      <div>
+        <h1>BIO-DATA</h1>
+        <p class="doc-subtitle">Aaron D &bull; USN: 1BO24CS001 &bull; 5th Semester, CSE-A</p>
+        <p class="doc-meta">
+          Department of Computer Science &amp; Engineering &bull;
+          Brindavan College of Engineering, Bengaluru &ndash; 560063
+        </p>
+      </div>
+      <div class="doc-actions no-print">
+        <button type="button" class="btn btn-primary" id="printBtn">
+          Print Bio-data
+        </button>
+      </div>
+    </section>
+
+    <!-- Personal Information -->
+    <section class="card section-card reveal">
+      <h2>Personal Information</h2>
+      <div class="table-responsive">
+        <table class="info-table">
+          <tbody>
+            <tr><th>Full Name</th><td>Aaron D</td></tr>
+            <tr><th>University Seat Number (USN)</th><td>1BO24CS001</td></tr>
+            <tr><th>Course &amp; Semester</th><td>B.E. in Computer Science &amp; Engineering (5th Semester, Section A)</td></tr>
+            <tr><th>College</th><td>Brindavan College of Engineering, Dwarakanagar, Bagalur Main Road, Yelahanka, Bengaluru &ndash; 560063</td></tr>
+            <tr><th>University</th><td>Visvesvaraya Technological University (VTU), Belagavi</td></tr>
+            <tr><th>Date of Birth</th><td>14 August 2006</td></tr>
+            <tr><th>Gender</th><td>Male</td></tr>
+            <tr><th>Nationality</th><td>Indian</td></tr>
+            <tr><th>Father's Name</th><td>David R</td></tr>
+            <tr><th>Mother's Name</th><td>Mary D</td></tr>
+            <tr><th>Languages Known</th><td>English, Kannada, Hindi</td></tr>
+            <tr><th>Permanent Address</th><td>#42, 3rd Cross, Dwarakanagar, Yelahanka, Bengaluru &ndash; 560063, Karnataka</td></tr>
+            <tr>
+              <th>Email Address</th>
+              <td>
+                aaron.d.cse@brindavancollege.edu.in
+                <button type="button" class="btn-inline no-print copy-email" data-email="aaron.d.cse@brindavancollege.edu.in">
+                  Copy
+                </button>
+              </td>
+            </tr>
+            <tr><th>Phone Number</th><td>+91 98450 12345</td></tr>
+            <tr><th>Hobbies &amp; Interests</th><td>UI Design, Competitive Coding, Chess, Tech Blogging, Photography</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Academic Qualification Table -->
+    <section class="card section-card reveal">
+      <h2>Academic Qualifications</h2>
+      <div class="table-responsive">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>Qualification</th>
+              <th>Institution / Board / University</th>
+              <th>Year</th>
+              <th>Score</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B.E. (CSE)</td>
+              <td>Brindavan College of Engineering, Bengaluru (VTU, Belagavi)</td>
+              <td>2024 &ndash; Present</td>
+              <td>8.75 CGPA</td>
+            </tr>
+            <tr>
+              <td>PUC (PCMC)</td>
+              <td>Dept. of Pre-University Education, Karnataka</td>
+              <td>2024</td>
+              <td>91.5%</td>
+            </tr>
+            <tr>
+              <td>SSLC (10th)</td>
+              <td>Karnataka Secondary Education Examination Board (KSEEB)</td>
+              <td>2022</td>
+              <td>93.2%</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Technical Strengths -->
+    <section class="card section-card reveal">
+      <h2>Technical Strengths</h2>
+      <ul class="clean-list">
+        <li><strong>Web Technologies:</strong> HTML5, CSS3, Responsive Design, JavaScript (ES6), jQuery, PHP.</li>
+        <li><strong>Programming Languages:</strong> C, C++, Java, Python.</li>
+        <li><strong>Databases &amp; Tools:</strong> MySQL, SQLite, Git, GitHub, VS Code, Linux CLI.</li>
+        <li><strong>Soft Skills:</strong> Team Collaboration, Technical Documentation, Analytical Problem Solving.</li>
+      </ul>
+    </section>
+
+    <!-- Declaration -->
+    <section class="card section-card declaration-box reveal">
+      <h2>Declaration</h2>
+      <p>
+        I hereby solemnly declare that all the information furnished above is true, complete, and
+        correct to the best of my knowledge and belief.
+      </p>
+      <div class="declaration-footer">
+        <div>
+          <p><strong>Place:</strong> Bengaluru</p>
+          <p><strong>Date:</strong> <span id="currentDate">17 December 2026</span></p>
+        </div>
+        <div class="signature-block">
+          <p class="signature-script">Aaron D</p>
+          <p><strong>(Aaron D)</strong></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer no-print">
+    <div class="container footer-inner">
+      <p>&copy; 2026 Aaron D (1BO24CS001) &bull; Brindavan College of Engineering, Bengaluru</p>
+      <p class="muted"><a href="resume.html">&larr; Back to Resume</a></p>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast no-print" role="status" aria-live="polite"></div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
